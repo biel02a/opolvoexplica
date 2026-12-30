@@ -1,0 +1,40 @@
+:root {
+  --fundo: #0b3b49; --agua: #11566a; --clara: #8fdbe4; --coral: #ff7a52; --areia: #f6ecd0; --tinta: #0a2a34;
+  --texto: 1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+  --titulo: ui-rounded, "Arial Rounded MT Bold", "Segoe UI Black", "Nunito", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--areia); color: var(--tinta); font: var(--texto); }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+h1, h2 { font-family: var(--titulo); font-weight: 900; line-height: 1.08; text-wrap: balance; margin: 0; }
+.faixa { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+.topo { background: linear-gradient(var(--agua), var(--fundo)); color: #fff; }
+.topo .faixa { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2.5rem; align-items: center; padding-block: 3rem; }
+.topo h1 { font-size: clamp(2.6rem, 7vw, 4.6rem); }
+.topo p { font-size: 1.25rem; max-width: 30ch; text-wrap: balance; margin: 1.1rem 0 1.7rem; color: #dff5f8; }
+.topo img { width: 100%; height: auto; display: block; border-radius: 1.25rem; }
+.redes { display: flex; flex-wrap: wrap; gap: .75rem; }
+.redes a { background: var(--coral); color: var(--tinta); font-weight: 700; text-decoration: none; padding: .7rem 1.2rem; border-radius: .7rem; }
+.redes a:hover { background: #ff9170; }
+.redes a + a { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px var(--clara); }
+.redes a + a:hover { background: rgb(143 219 228 / .15); }
+main.faixa { padding-block: 3rem; }
+.blocos { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 3rem; }
+h2 { font-size: 1.6rem; margin-bottom: .7rem; }
+main p, main ul { margin: 0 0 1rem; max-width: 62ch; }
+main ul { padding-left: 1.2rem; }
+main a { font-weight: 600; overflow-wrap: anywhere; }
+.simples h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 1.5rem; }
+.simples h2 { font-size: 1.2rem; margin: 1.8rem 0 .4rem; }
+.topo .volta { display: flex; align-items: center; gap: .7rem; padding-block: .9rem; font-weight: 700; text-decoration: none; }
+.topo .volta img { width: 44px; height: 44px; border-radius: 50%; }
+footer { background: var(--fundo); color: #dff5f8; }
+footer .faixa { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.5rem; padding-block: 1.4rem; }
+@media (max-width: 46rem) {
+  .topo div.faixa { grid-template-columns: 1fr; gap: 1.75rem; padding-block: 2rem; }
+  .topo div.faixa > img { order: -1; }
+  .blocos { grid-template-columns: 1fr; }
+  footer span { width: 100%; }
+  footer a { padding-block: .4rem; }
+}
